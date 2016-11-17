@@ -4,4 +4,4 @@
 3. Documentar README do polisClientServer, e do polisClientParticipation
 4. Investigar funcionamento do cadastro e das APIs
 5. Alinhamento estratégico com mantenedores oficiais
-6. Encontrar cenários de limpeza (SOLID) no polisClientAdmin
+6. Encontrar cenários de limpeza e aplicação do SOLID no polisClientAdmin
